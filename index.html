@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171815">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <title>Gym App</title>
+</head>
+<body>
+
+
+   <main>
+    <header>
+        <p>Training plan</p>
+        <h1>Workout routine</h1>
+    </header>
+
+    <nav id="day-selector" aria-label="Workout days"></nav>
+
+    <section id="workout-heading"></section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Exercise</th>
+                <th>Sets x Reps</th>
+                <th>Rest</th>
+                <th>Weight</th>
+            </tr>
+        </thead>
+
+        <tbody id="exercise-list"></tbody>
+    </table>
+    <button type="button" id="save-weights">
+        Save Weights
+    </button>
+    <p id="save-status" aria-live="polite"></p>
+   </main> 
+
+<script src="app.js"></script>
+</body>
+</html>
